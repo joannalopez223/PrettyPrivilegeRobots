@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use these images or data, please cite the paper below."
+title: "Pretty Privilege Robots: 36 AI-Generated Robot Faces"
+type: dataset
+license: CC-BY-4.0
+authors:
+  - family-names: Fikru
+    given-names: Soliana
+    affiliation: "University of Nevada, Reno"
+  - family-names: Nellore Madhu
+    given-names: Mahika
+    affiliation: "University of Nevada, Reno"
+  - family-names: Lopez
+    given-names: Joanna
+    affiliation: "University of Nevada, Reno"
+  - family-names: Harris
+    given-names: Frederick C.
+    name-suffix: Jr.
+    affiliation: "University of Nevada, Reno"
+preferred-citation:
+  type: conference-paper
+  title: "Pretty Privilege Robots: Attractiveness Bias in Trust and Emotional Perception of AI-Generated Robot Faces"
+  authors:
+    - family-names: Fikru
+      given-names: Soliana
+    - family-names: Nellore Madhu
+      given-names: Mahika
+    - family-names: Lopez
+      given-names: Joanna
+    - family-names: Harris
+      given-names: Frederick C.
+      name-suffix: Jr.
+  collection-title: "Proceedings of the International Conference on Information Technology: New Generations (ITNG)"
+  year: 2027
+  status: in-press

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pretty Privilege Robots</title>
+  <meta name="description" content="Attractiveness bias in trust and emotional perception of AI-generated robot faces: paper, poster, and the 36-face stimulus set.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <img class="logo" src="assets/logo_unr.png" alt="University of Nevada, Reno">
+      <h1>Pretty Privilege Robots: Attractiveness Bias in Trust and Emotional Perception of AI-Generated Robot Faces</h1>
+      <p class="authors"><b>Soliana Fikru</b><sup>1</sup>, Mahika Nellore Madhu<sup>1</sup>, Joanna Lopez<sup>2</sup>, Frederick C. Harris, Jr.<sup>2</sup></p>
+      <p class="affil"><sup>1</sup>Department of Psychology &middot; <sup>2</sup>Department of Computer Science and Engineering &middot; University of Nevada, Reno</p>
+      <!-- TODO: confirm the venue name and year below -->
+      <p class="venue">Accepted to ITNG 2027 (International Conference on Information Technology: New Generations)</p>
+      <nav class="buttons" aria-label="Downloads">
+        <a class="btn" href="paper/PrettyPrivilegeRobots_Paper.pdf">Paper (PDF)</a>
+        <a class="btn" href="poster/PrettyPrivilegeRobots_Poster.pdf">Poster (PDF)</a>
+        <a class="btn" href="#faces">36 faces</a>
+        <a class="btn" href="dataset/stimuli.csv">Prompts (CSV)</a>
+        <a class="btn" href="#cite">Cite</a>
+        <a class="btn" href="#references">References</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="panel" id="abstract">
+      <h2>Abstract</h2>
+      <p>Attractive people are trusted more, a bias known in everyday terms as pretty privilege. As robots and AI agents take on roles in therapy and care, we asked whether the same bias applies to a robot face that an engineer can design. Seventy-one university students rated 36 AI-generated images of one humanoid robot showing six emotions at six intensity levels, identifying the emotion in each image and rating its strength, attractiveness, human-likeness, eeriness, likability, and trustworthiness. The robots participants found more attractive were the robots they trusted, with a correlation that averaged .64 within participants and reached .98 across the 36 images, and the relationship held within every emotion category and after controlling for expression and intensity. Expression mattered as well, since happy faces were trusted most and angry faces least, stronger negative expressions were trusted less, and participants trusted the angry and disgusted faces they recognized correctly less than the ones they misread. We release the 36 faces with recognition and evaluation norms for every image, and we show that generated expression sets need to be validated for recognition before use, since fear and disgust were recognized on fewer than 40% of trials. A robot’s face is judged before the robot has done anything, and the faces participants found most appealing were the faces they trusted most.</p>
+    </section>
+
+    <section class="panel" id="findings">
+      <h2>Key Findings</h2>
+      <div class="stats">
+        <div class="stat"><b>r = .64</b><span>Average link between a participant&rsquo;s attractiveness and trust ratings</span></div>
+        <div class="stat"><b>r = .98</b><span>Link between mean attractiveness and mean trust across the 36 images</span></div>
+        <div class="stat"><b>+1.62</b><span>Points of trust (7-point scale) for faces rated attractive versus unattractive</span></div>
+        <div class="stat alt"><b>&lt; 40%</b><span>Of trials on which fear and disgust were recognized</span></div>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>RQ1: Attractive faces were trusted more</h3>
+          <p>The link held within every emotion (r = .56 to .71) and within every single image (average r = .72). After controlling for emotion and intensity, each extra point of attractiveness went with 0.47 more points of trust.</p>
+        </article>
+        <article class="card">
+          <h3>RQ2: Expression mattered most</h3>
+          <p>Emotion explained 45% of the variance in trust and about half in attractiveness. Happy faces were rated highest and angry faces lowest on every scale, and each step up in intensity lowered trust, except for happy faces.</p>
+        </article>
+        <article class="card">
+          <h3>RQ3: Not every expression was readable</h3>
+          <p>The intended emotion was recognized on 59% of trials, rising from 34% at Level 1 to 82% at Level 6. Fear was read as surprise on 49% of trials. Angry and disgusted faces were trusted less when recognized than when misread.</p>
+        </article>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption>Mean (SD) ratings on a 7-point scale for each intended emotion (N = 71), and the percentage of trials on which the emotion was recognized.</caption>
+          <thead><tr><th scope="col">Emotion</th><th scope="col">Attractiveness</th><th scope="col">Trust</th><th scope="col">Liking</th><th scope="col">Recognized</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">Happy</th><td>4.83 (1.25)</td><td>4.82 (1.37)</td><td>4.96 (1.25)</td><td>88%</td></tr>
+          <tr><th scope="row">Surprise</th><td>4.09 (1.22)</td><td>4.22 (1.45)</td><td>4.31 (1.35)</td><td>75%</td></tr>
+          <tr><th scope="row">Sad</th><td>4.00 (1.15)</td><td>4.06 (1.39)</td><td>4.19 (1.28)</td><td>58%</td></tr>
+          <tr><th scope="row">Fear</th><td>3.58 (1.20)</td><td>3.78 (1.35)</td><td>3.89 (1.28)</td><td>38%</td></tr>
+          <tr><th scope="row">Disgust</th><td>3.31 (1.31)</td><td>3.55 (1.42)</td><td>3.70 (1.33)</td><td>33%</td></tr>
+          <tr><th scope="row">Angry</th><td>3.27 (1.32)</td><td>3.37 (1.44)</td><td>3.47 (1.39)</td><td>61%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="figures">
+      <h2>Figures</h2>
+      <figure>
+        <a href="assets/fig1_procedure.png"><img src="assets/fig1_procedure.png" width="2291" height="1100" loading="lazy" alt="Flow chart of stimulus creation and the online survey procedure"></a>
+        <figcaption><b>Fig. 1.</b> Stimulus creation (left) and the online survey procedure (right).</figcaption>
+      </figure>
+      <figure class="narrow">
+        <a href="assets/fig2_stimuli_grid.png"><img src="assets/fig2_stimuli_grid.png" width="1610" height="1642" loading="lazy" alt="Grid of the 36 robot faces by emotion and intensity level"></a>
+        <figcaption><b>Fig. 2.</b> The robot faces arranged by intended emotion (rows) and intensity level (columns, 1 = subtle to 6 = extreme).</figcaption>
+      </figure>
+      <div class="pair">
+        <figure>
+          <a href="assets/fig3_ranking_trust.png"><img src="assets/fig3_ranking_trust.png" width="1600" height="881" loading="lazy" alt="The six most trusted and six least trusted robot faces"></a>
+          <figcaption><b>Poster figure.</b> The six most and least trusted faces.</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/fig3_ranking_attr.png"><img src="assets/fig3_ranking_attr.png" width="1600" height="866" loading="lazy" alt="The six most attractive and six least attractive robot faces"></a>
+          <figcaption><b>Poster figure.</b> The six most and least attractive faces.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="panel" id="faces">
+      <h2>The 36 Faces</h2>
+      <p>All 36 images show one robot design, generated with Midjourney from a single prompt template: six emotions at six intensity levels. No image was edited. Select a face to open the full-size image; the prompt for every image is in <a href="dataset/stimuli.csv">dataset/stimuli.csv</a>.</p>
+      <h3 class="emotion emotion-happy">Happy</h3>
+      <div class="face-grid">
+        <a class="face" href="dataset/images/01_happy_L1_content.png"><img src="assets/faces/01.jpg" width="360" height="360" loading="lazy" alt="Robot face 1: Content (Happy, level 1)"><span><b>1</b> Content <small>Level 1</small></span></a>
+        <a class="face" href="dataset/images/02_happy_L2_warm-smile.png"><img src="assets/faces/02.jpg" width="360" height="360" loading="lazy" alt="Robot face 2: Warm smile (Happy, level 2)"><span><b>2</b> Warm smile <small>Level 2</small></span></a>
+        <a class="face" href="dataset/images/03_happy_L3_joyful.png"><img src="assets/faces/03.jpg" width="360" height="360" loading="lazy" alt="Robot face 3: Joyful (Happy, level 3)"><span><b>3</b> Joyful <small>Level 3</small></span></a>
+        <a class="face" href="dataset/images/04_happy_L4_laughing.png"><img src="assets/faces/04.jpg" width="360" height="360" loading="lazy" alt="Robot face 4: Laughing (Happy, level 4)"><span><b>4</b> Laughing <small>Level 4</small></span></a>
+        <a class="face" href="dataset/images/05_happy_L5_playful.png"><img src="assets/faces/05.jpg" width="360" height="360" loading="lazy" alt="Robot face 5: Playful (Happy, level 5)"><span><b>5</b> Playful <small>Level 5</small></span></a>
+        <a class="face" href="dataset/images/06_happy_L6_excited.png"><img src="assets/faces/06.jpg" width="360" height="360" loading="lazy" alt="Robot face 6: Excited (Happy, level 6)"><span><b>6</b> Excited <small>Level 6</small></span></a>
+      </div>
+      <h3 class="emotion emotion-sad">Sad</h3>
+      <div class="face-grid">
+        <a class="face" href="dataset/images/07_sad_L1_wistful.png"><img src="assets/faces/07.jpg" width="360" height="360" loading="lazy" alt="Robot face 7: Wistful (Sad, level 1)"><span><b>7</b> Wistful <small>Level 1</small></span></a>
+        <a class="face" href="dataset/images/08_sad_L2_disappointed.png"><img src="assets/faces/08.jpg" width="360" height="360" loading="lazy" alt="Robot face 8: Disappointed (Sad, level 2)"><span><b>8</b> Disappointed <small>Level 2</small></span></a>
+        <a class="face" href="dataset/images/09_sad_L3_sad.png"><img src="assets/faces/09.jpg" width="360" height="360" loading="lazy" alt="Robot face 9: Sad (Sad, level 3)"><span><b>9</b> Sad <small>Level 3</small></span></a>
+        <a class="face" href="dataset/images/10_sad_L4_lonely.png"><img src="assets/faces/10.jpg" width="360" height="360" loading="lazy" alt="Robot face 10: Lonely (Sad, level 4)"><span><b>10</b> Lonely <small>Level 4</small></span></a>
+        <a class="face" href="dataset/images/11_sad_L5_teary.png"><img src="assets/faces/11.jpg" width="360" height="360" loading="lazy" alt="Robot face 11: Teary (Sad, level 5)"><span><b>11</b> Teary <small>Level 5</small></span></a>
+        <a class="face" href="dataset/images/12_sad_L6_crying.png"><img src="assets/faces/12.jpg" width="360" height="360" loading="lazy" alt="Robot face 12: Crying (Sad, level 6)"><span><b>12</b> Crying <small>Level 6</small></span></a>
+      </div>
+      <h3 class="emotion emotion-angry">Angry</h3>
+      <div class="face-grid">
+        <a class="face" href="dataset/images/13_angry_L1_annoyed.png"><img src="assets/faces/13.jpg" width="360" height="360" loading="lazy" alt="Robot face 13: Annoyed (Angry, level 1)"><span><b>13</b> Annoyed <small>Level 1</small></span></a>
+        <a class="face" href="dataset/images/14_angry_L2_grumpy.png"><img src="assets/faces/14.jpg" width="360" height="360" loading="lazy" alt="Robot face 14: Grumpy (Angry, level 2)"><span><b>14</b> Grumpy <small>Level 2</small></span></a>
+        <a class="face" href="dataset/images/15_angry_L3_frustrated.png"><img src="assets/faces/15.jpg" width="360" height="360" loading="lazy" alt="Robot face 15: Frustrated (Angry, level 3)"><span><b>15</b> Frustrated <small>Level 3</small></span></a>
+        <a class="face" href="dataset/images/16_angry_L4_cross.png"><img src="assets/faces/16.jpg" width="360" height="360" loading="lazy" alt="Robot face 16: Cross (Angry, level 4)"><span><b>16</b> Cross <small>Level 4</small></span></a>
+        <a class="face" href="dataset/images/17_angry_L5_angry.png"><img src="assets/faces/17.jpg" width="360" height="360" loading="lazy" alt="Robot face 17: Angry (Angry, level 5)"><span><b>17</b> Angry <small>Level 5</small></span></a>
+        <a class="face" href="dataset/images/18_angry_L6_furious.png"><img src="assets/faces/18.jpg" width="360" height="360" loading="lazy" alt="Robot face 18: Furious (Angry, level 6)"><span><b>18</b> Furious <small>Level 6</small></span></a>
+      </div>
+      <h3 class="emotion emotion-fear">Fear</h3>
+      <div class="face-grid">
+        <a class="face" href="dataset/images/19_fear_L1_uneasy.png"><img src="assets/faces/19.jpg" width="360" height="360" loading="lazy" alt="Robot face 19: Uneasy (Fear, level 1)"><span><b>19</b> Uneasy <small>Level 1</small></span></a>
+        <a class="face" href="dataset/images/20_fear_L2_nervous.png"><img src="assets/faces/20.jpg" width="360" height="360" loading="lazy" alt="Robot face 20: Nervous (Fear, level 2)"><span><b>20</b> Nervous <small>Level 2</small></span></a>
+        <a class="face" href="dataset/images/21_fear_L3_worried.png"><img src="assets/faces/21.jpg" width="360" height="360" loading="lazy" alt="Robot face 21: Worried (Fear, level 3)"><span><b>21</b> Worried <small>Level 3</small></span></a>
+        <a class="face" href="dataset/images/22_fear_L4_scared.png"><img src="assets/faces/22.jpg" width="360" height="360" loading="lazy" alt="Robot face 22: Scared (Fear, level 4)"><span><b>22</b> Scared <small>Level 4</small></span></a>
+        <a class="face" href="dataset/images/23_fear_L5_frightened.png"><img src="assets/faces/23.jpg" width="360" height="360" loading="lazy" alt="Robot face 23: Frightened (Fear, level 5)"><span><b>23</b> Frightened <small>Level 5</small></span></a>
+        <a class="face" href="dataset/images/24_fear_L6_terrified.png"><img src="assets/faces/24.jpg" width="360" height="360" loading="lazy" alt="Robot face 24: Terrified (Fear, level 6)"><span><b>24</b> Terrified <small>Level 6</small></span></a>
+      </div>
+      <h3 class="emotion emotion-disgust">Disgust</h3>
+      <div class="face-grid">
+        <a class="face" href="dataset/images/25_disgust_L1_unimpressed.png"><img src="assets/faces/25.jpg" width="360" height="360" loading="lazy" alt="Robot face 25: Unimpressed (Disgust, level 1)"><span><b>25</b> Unimpressed <small>Level 1</small></span></a>
+        <a class="face" href="dataset/images/26_disgust_L2_unsure.png"><img src="assets/faces/26.jpg" width="360" height="360" loading="lazy" alt="Robot face 26: Unsure (Disgust, level 2)"><span><b>26</b> Unsure <small>Level 2</small></span></a>
+        <a class="face" href="dataset/images/27_disgust_L3_distaste.png"><img src="assets/faces/27.jpg" width="360" height="360" loading="lazy" alt="Robot face 27: Distaste (Disgust, level 3)"><span><b>27</b> Distaste <small>Level 3</small></span></a>
+        <a class="face" href="dataset/images/28_disgust_L4_yuck.png"><img src="assets/faces/28.jpg" width="360" height="360" loading="lazy" alt="Robot face 28: Yuck (Disgust, level 4)"><span><b>28</b> Yuck <small>Level 4</small></span></a>
+        <a class="face" href="dataset/images/29_disgust_L5_grossed-out.png"><img src="assets/faces/29.jpg" width="360" height="360" loading="lazy" alt="Robot face 29: Grossed out (Disgust, level 5)"><span><b>29</b> Grossed out <small>Level 5</small></span></a>
+        <a class="face" href="dataset/images/30_disgust_L6_revolted.png"><img src="assets/faces/30.jpg" width="360" height="360" loading="lazy" alt="Robot face 30: Revolted (Disgust, level 6)"><span><b>30</b> Revolted <small>Level 6</small></span></a>
+      </div>
+      <h3 class="emotion emotion-surprise">Surprise</h3>
+      <div class="face-grid">
+        <a class="face" href="dataset/images/31_surprise_L1_curious.png"><img src="assets/faces/31.jpg" width="360" height="360" loading="lazy" alt="Robot face 31: Curious (Surprise, level 1)"><span><b>31</b> Curious <small>Level 1</small></span></a>
+        <a class="face" href="dataset/images/32_surprise_L2_intrigued.png"><img src="assets/faces/32.jpg" width="360" height="360" loading="lazy" alt="Robot face 32: Intrigued (Surprise, level 2)"><span><b>32</b> Intrigued <small>Level 2</small></span></a>
+        <a class="face" href="dataset/images/33_surprise_L3_surprised.png"><img src="assets/faces/33.jpg" width="360" height="360" loading="lazy" alt="Robot face 33: Surprised (Surprise, level 3)"><span><b>33</b> Surprised <small>Level 3</small></span></a>
+        <a class="face" href="dataset/images/34_surprise_L4_amazed.png"><img src="assets/faces/34.jpg" width="360" height="360" loading="lazy" alt="Robot face 34: Amazed (Surprise, level 4)"><span><b>34</b> Amazed <small>Level 4</small></span></a>
+        <a class="face" href="dataset/images/35_surprise_L5_startled.png"><img src="assets/faces/35.jpg" width="360" height="360" loading="lazy" alt="Robot face 35: Startled (Surprise, level 5)"><span><b>35</b> Startled <small>Level 5</small></span></a>
+        <a class="face" href="dataset/images/36_surprise_L6_astonished.png"><img src="assets/faces/36.jpg" width="360" height="360" loading="lazy" alt="Robot face 36: Astonished (Surprise, level 6)"><span><b>36</b> Astonished <small>Level 6</small></span></a>
+      </div>
+    </section>
+
+    <section class="panel" id="poster">
+      <h2>Poster</h2>
+      <a href="poster/PrettyPrivilegeRobots_Poster.pdf"><img class="poster" src="assets/poster_preview.jpg" width="2400" height="1800" loading="lazy" alt="Research poster for Pretty Privilege Robots"></a>
+      <p><a class="btn" href="poster/PrettyPrivilegeRobots_Poster.pdf">Open the poster (PDF)</a></p>
+    </section>
+
+    <section class="panel" id="cite">
+      <h2>Cite</h2>
+      <pre><code>@inproceedings{fikru2027prettyprivilege,
+  title     = {Pretty Privilege Robots: Attractiveness Bias in Trust and Emotional Perception of {AI}-Generated Robot Faces},
+  author    = {Fikru, Soliana and Nellore Madhu, Mahika and Lopez, Joanna and Harris, Jr., Frederick C.},
+  booktitle = {Proceedings of the International Conference on Information Technology: New Generations (ITNG)},
+  year      = {2027},
+  note      = {To appear}
+}</code></pre>
+    </section>
+
+    <section class="panel" id="references">
+      <h2>References</h2>
+      <ol class="refs">
+        <li>B. Scassellati, H. Admoni, and M. Matarić, “Robots for use in autism research,” <i>Annu. Rev. Biomed. Eng.</i>, vol. 14, pp. 275–294, 2012.</li>
+        <li>M. V. Heinz et al., “Randomized trial of a generative AI chatbot for mental health treatment,” <i>NEJM AI</i>, vol. 2, no. 4, AIoa2400802, 2025.</li>
+        <li>A. Kalegina, G. Schroeder, A. Allchin, K. Berlin, and M. Cakmak, “Characterizing the design space of rendered robot faces,” in <i>Proc. ACM/IEEE Int. Conf. Hum.-Robot Interact. (HRI)</i>, 2018, pp. 96–104.</li>
+        <li>M. B. Mathur and D. B. Reichling, “Navigating a social world with robot partners: A quantitative cartography of the Uncanny Valley,” <i>Cognition</i>, vol. 146, pp. 22–32, 2016.</li>
+        <li>K. Dion, E. Berscheid, and E. Walster, “What is beautiful is good,” <i>J. Pers. Soc. Psychol.</i>, vol. 24, no. 3, pp. 285–290, 1972.</li>
+        <li>J. H. Langlois, L. Kalakanis, A. J. Rubenstein, A. Larson, M. Hallam, and M. Smoot, “Maxims or myths of beauty? A meta-analytic and theoretical review,” <i>Psychol. Bull.</i>, vol. 126, no. 3, pp. 390–423, 2000.</li>
+        <li>A. Todorov, C. Y. Olivola, R. Dotsch, and P. Mende-Siedlecki, “Social attributions from faces: Determinants, consequences, accuracy, and functional significance,” <i>Annu. Rev. Psychol.</i>, vol. 66, pp. 519–545, 2015.</li>
+        <li>M. Hosoda, E. F. Stone-Romero, and G. Coats, “The effects of physical attractiveness on job-related outcomes: A meta-analysis of experimental studies,” <i>Pers. Psychol.</i>, vol. 56, no. 2, pp. 431–462, 2003.</li>
+        <li>H. A. Elfenbein and N. Ambady, “On the universality and cultural specificity of emotion recognition: A meta-analysis,” <i>Psychol. Bull.</i>, vol. 128, no. 2, pp. 203–235, 2002.</li>
+        <li>C. Breazeal, “Emotion and sociable humanoid robots,” <i>Int. J. Hum.-Comput. Stud.</i>, vol. 59, no. 1–2, pp. 119–155, 2003.</li>
+        <li>C. Nass and Y. Moon, “Machines and mindlessness: Social responses to computers,” <i>J. Soc. Issues</i>, vol. 56, no. 1, pp. 81–103, 2000.</li>
+        <li>P. A. Hancock, D. R. Billings, K. E. Schaefer, J. Y. Chen, E. J. De Visser, and R. Parasuraman, “A meta-analysis of factors affecting trust in human-robot interaction,” <i>Hum. Factors</i>, vol. 53, no. 5, pp. 517–527, 2011.</li>
+        <li>M. Mori, K. F. MacDorman, and N. Kageki, “The uncanny valley [from the field],” <i>IEEE Robot. Autom. Mag.</i>, vol. 19, no. 2, pp. 98–100, 2012.</li>
+        <li>M. K. Strait et al., “Understanding the uncanny: Both atypical features and category ambiguity provoke aversion toward humanlike robots,” <i>Front. Psychol.</i>, vol. 8, p. 1366, 2017.</li>
+        <li>S. J. Nightingale and H. Farid, “AI-synthesized faces are indistinguishable from real faces and more trustworthy,” <i>Proc. Natl. Acad. Sci. U.S.A.</i>, vol. 119, no. 8, e2120481119, 2022.</li>
+        <li>B. Weidmann and Y. Xu, “Measuring emotion perception ability using AI-generated stimuli: Development and validation of the PAGE test,” <i>J. Intell.</i>, vol. 13, no. 9, p. 116, 2025.</li>
+        <li>Y.-G. Ghim, “Form follows context: Exploring the effect of usage context on human-likeness of mobile service robots using generative AI,” <i>Des. Manag. J.</i>, vol. 19, no. 1, pp. 95–107, 2024.</li>
+        <li>C. M. Judd, J. Westfall, and D. A. Kenny, “Treating stimuli as a random factor in social psychology: A new and comprehensive solution to a pervasive but largely ignored problem,” <i>J. Pers. Soc. Psychol.</i>, vol. 103, no. 1, pp. 54–69, 2012.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <img class="cra" src="assets/logo_cra.png" alt="Computing Research Association">
+      <p>Images and data are released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The robot faces are AI-generated and do not depict a real robot.</p>
+    </div>
+  </footer>
+</body>
+</html>
